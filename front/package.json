@@ -16,6 +16,6 @@
 		"easymde": "^2.21.0",
 		"esbuild": "^0.28",
 		"esbuild-style-plugin": "^1",
-		"sass": "^1"
+		"sass": "^2.0.0"
 	}
 }
